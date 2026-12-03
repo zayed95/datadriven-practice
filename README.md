@@ -12,7 +12,7 @@ Scored work from [DataDriven](https://datadriven.io/u/zayed95), committed here a
 | [The Crown Jewels](./practice/sql/the-crown-jewels) | SQL | Easy | 2026-11-29 |
 | [Selling Where Nobody Lives](./practice/sql/selling-where-nobody-lives) | SQL | Medium | 2026-11-28 |
 | [Tokens With Non-Read Scope Prefix](./practice/sql/tokens-with-non-read-scope-prefix) | SQL | Medium | 2026-11-25 |
-| [Above the Fold](./practice/sql/above-the-fold) | SQL | Hard | 2026-11-24 |
+| [Above the Fold](./practice/sql/above-the-fold) | SQL | Easy | 2026-11-24 |
 | [Where You Stand](./practice/sql/where-you-stand) | SQL | Easy | 2026-11-24 |
 | [Mentorship User Pairs](./practice/sql/mentorship-user-pairs) | SQL | Medium | 2026-11-23 |
 | [The Cache That Ate the Cluster](./practice/sql/the-cache-that-ate-the-cluster) | SQL | Medium | 2026-11-23 |
