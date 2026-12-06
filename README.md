@@ -31,7 +31,7 @@ Scored work from [DataDriven](https://datadriven.io/u/zayed95), committed here a
 | [The Original Keeper](./practice/python/the-original-keeper) | Python | Easy | 2026-11-08 |
 | [Where the Lines Break](./practice/python/where-the-lines-break) | Python | Easy | 2026-11-08 |
 | [Average Review Comments by Author](./practice/sql/average-review-comments-by-author) | SQL | Medium | 2026-11-08 |
-| [Year-over-Year Content Launches](./practice/sql/year-over-year-content-launches) | SQL | Medium | 2026-11-07 |
+| [Year-over-Year Content Launches](./practice/sql/year-over-year-content-launches) | SQL | Hard | 2026-11-07 |
 | [User Devices](./practice/sql/user-devices) | SQL | Medium | 2026-11-05 |
 | [Still Standing](./practice/sql/still-standing) | SQL | Hard | 2026-11-04 |
 | [Engagement by Content Type](./practice/sql/engagement-by-content-type) | SQL | Hard | 2026-11-04 |
