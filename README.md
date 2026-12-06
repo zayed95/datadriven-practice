@@ -33,7 +33,7 @@ Scored work from [DataDriven](https://datadriven.io/u/zayed95), committed here a
 | [Average Review Comments by Author](./practice/sql/average-review-comments-by-author) | SQL | Medium | 2026-11-08 |
 | [Year-over-Year Content Launches](./practice/sql/year-over-year-content-launches) | SQL | Medium | 2026-11-07 |
 | [User Devices](./practice/sql/user-devices) | SQL | Medium | 2026-11-05 |
-| [Still Standing](./practice/sql/still-standing) | SQL | Medium | 2026-11-04 |
+| [Still Standing](./practice/sql/still-standing) | SQL | Hard | 2026-11-04 |
 | [Engagement by Content Type](./practice/sql/engagement-by-content-type) | SQL | Hard | 2026-11-04 |
 | [The Dormant Accounts](./practice/sql/the-dormant-accounts) | SQL | Hard | 2026-11-03 |
 | [Views by Content Type](./practice/sql/views-by-content-type) | SQL | Easy | 2026-11-02 |
