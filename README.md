@@ -27,7 +27,7 @@ Scored work from [DataDriven](https://datadriven.io/u/zayed95), committed here a
 | [The Loudest in the Room](./practice/sql/the-loudest-in-the-room) | SQL | Medium | 2026-11-11 |
 | [Users Per Device Type](./practice/sql/users-per-device-type) | SQL | Easy | 2026-11-10 |
 | [The Scorched Earth Reviews](./practice/sql/the-scorched-earth-reviews) | SQL | Easy | 2026-11-10 |
-| [Past the Threshold](./practice/sql/past-the-threshold) | SQL | Medium | 2026-11-09 |
+| [Past the Threshold](./practice/sql/past-the-threshold) | SQL | Easy | 2026-11-09 |
 | [The Original Keeper](./practice/python/the-original-keeper) | Python | Easy | 2026-11-08 |
 | [Where the Lines Break](./practice/python/where-the-lines-break) | Python | Easy | 2026-11-08 |
 | [Average Review Comments by Author](./practice/sql/average-review-comments-by-author) | SQL | Medium | 2026-11-08 |
