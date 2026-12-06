@@ -11,7 +11,7 @@ Scored work from [DataDriven](https://datadriven.io/u/zayed95), committed here a
 | [Between Worlds](./practice/sql/between-worlds) | SQL | Easy | 2026-12-02 |
 | [The Crown Jewels](./practice/sql/the-crown-jewels) | SQL | Easy | 2026-11-29 |
 | [Selling Where Nobody Lives](./practice/sql/selling-where-nobody-lives) | SQL | Medium | 2026-11-28 |
-| [Tokens With Non-Read Scope Prefix](./practice/sql/tokens-with-non-read-scope-prefix) | SQL | Medium | 2026-11-25 |
+| [Tokens With Non-Read Scope Prefix](./practice/sql/tokens-with-non-read-scope-prefix) | SQL | Easy | 2026-11-25 |
 | [Above the Fold](./practice/sql/above-the-fold) | SQL | Medium | 2026-11-24 |
 | [Where You Stand](./practice/sql/where-you-stand) | SQL | Hard | 2026-11-24 |
 | [Mentorship User Pairs](./practice/sql/mentorship-user-pairs) | SQL | Medium | 2026-11-23 |
