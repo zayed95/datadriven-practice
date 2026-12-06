@@ -8,6 +8,7 @@ Scored work from [DataDriven](https://datadriven.io/u/zayed95), committed here a
 
 | Problem | Domain | Difficulty | Solved |
 |---|---|---|---|
+| [Most Active Chat Users](./practice/sql/most-active-chat-users) | SQL | Medium | 2026-12-06 |
 | [Between Worlds](./practice/sql/between-worlds) | SQL | Hard | 2026-12-02 |
 | [The Crown Jewels](./practice/sql/the-crown-jewels) | SQL | Easy | 2026-11-29 |
 | [Selling Where Nobody Lives](./practice/sql/selling-where-nobody-lives) | SQL | Medium | 2026-11-28 |
