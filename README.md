@@ -36,7 +36,7 @@ Scored work from [DataDriven](https://datadriven.io/u/zayed95), committed here a
 | [Still Standing](./practice/sql/still-standing) | SQL | Medium | 2026-11-04 |
 | [Engagement by Content Type](./practice/sql/engagement-by-content-type) | SQL | Medium | 2026-11-04 |
 | [The Dormant Accounts](./practice/sql/the-dormant-accounts) | SQL | Easy | 2026-11-03 |
-| [Views by Content Type](./practice/sql/views-by-content-type) | SQL | Medium | 2026-11-02 |
+| [Views by Content Type](./practice/sql/views-by-content-type) | SQL | Easy | 2026-11-02 |
 | [Suspected Bot Sessions](./practice/sql/suspected-bot-sessions) | SQL | Medium | 2026-11-02 |
 
 <!-- datadriven:index:end -->
