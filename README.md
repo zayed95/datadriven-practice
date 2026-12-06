@@ -18,7 +18,7 @@ Scored work from [DataDriven](https://datadriven.io/u/zayed95), committed here a
 | [The Cache That Ate the Cluster](./practice/sql/the-cache-that-ate-the-cluster) | SQL | Medium | 2026-11-23 |
 | [First Interaction Credit](./practice/sql/first-interaction-credit) | SQL | Hard | 2026-11-23 |
 | [Deep Pockets](./practice/sql/deep-pockets) | SQL | Medium | 2026-11-23 |
-| [The Hunger Shift](./practice/data_modeling/the-hunger-shift) | Data Modeling | Medium | 2026-11-22 |
+| [The Hunger Shift](./practice/data_modeling/the-hunger-shift) | Data Modeling | Easy | 2026-11-22 |
 | [Across the Aisles](./practice/sql/across-the-aisles) | SQL | Hard | 2026-11-22 |
 | [Allocations in Top Spending Region](./practice/sql/allocations-in-top-spending-region) | SQL | Hard | 2026-11-17 |
 | [The Perennials](./practice/sql/the-perennials) | SQL | Medium | 2026-11-17 |
