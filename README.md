@@ -33,7 +33,7 @@ Scored work from [DataDriven](https://datadriven.io/u/zayed95), committed here a
 | [Where the Lines Break](./practice/python/where-the-lines-break) | Python | Easy | 2026-11-08 |
 | [Average Review Comments by Author](./practice/sql/average-review-comments-by-author) | SQL | Medium | 2026-11-08 |
 | [Year-over-Year Content Launches](./practice/sql/year-over-year-content-launches) | SQL | Hard | 2026-11-07 |
-| [User Devices](./practice/sql/user-devices) | SQL | Medium | 2026-11-05 |
+| [Signed In Elsewhere](./practice/sql/signed-in-elsewhere) | SQL | Medium | 2026-11-05 |
 | [Still Standing](./practice/sql/still-standing) | SQL | Hard | 2026-11-04 |
 | [The Long and the Short](./practice/sql/the-long-and-the-short) | SQL | Hard | 2026-11-04 |
 | [Long Time No See](./practice/sql/long-time-no-see) | SQL | Hard | 2026-11-03 |
