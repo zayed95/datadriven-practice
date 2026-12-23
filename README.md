@@ -38,7 +38,7 @@ Scored work from [DataDriven](https://datadriven.io/u/zayed95), committed here a
 | [Engagement by Content Type](./practice/sql/engagement-by-content-type) | SQL | Hard | 2026-11-04 |
 | [Long Time No See](./practice/sql/long-time-no-see) | SQL | Hard | 2026-11-03 |
 | [In Plain View](./practice/sql/in-plain-view) | SQL | Easy | 2026-11-02 |
-| [Suspected Bot Sessions](./practice/sql/suspected-bot-sessions) | SQL | Medium | 2026-11-02 |
+| [Gone in Seconds](./practice/sql/gone-in-seconds) | SQL | Medium | 2026-11-02 |
 
 <!-- datadriven:index:end -->
 
