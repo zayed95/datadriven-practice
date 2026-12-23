@@ -35,7 +35,7 @@ Scored work from [DataDriven](https://datadriven.io/u/zayed95), committed here a
 | [Year-over-Year Content Launches](./practice/sql/year-over-year-content-launches) | SQL | Hard | 2026-11-07 |
 | [User Devices](./practice/sql/user-devices) | SQL | Medium | 2026-11-05 |
 | [Still Standing](./practice/sql/still-standing) | SQL | Hard | 2026-11-04 |
-| [Engagement by Content Type](./practice/sql/engagement-by-content-type) | SQL | Hard | 2026-11-04 |
+| [The Long and the Short](./practice/sql/the-long-and-the-short) | SQL | Hard | 2026-11-04 |
 | [Long Time No See](./practice/sql/long-time-no-see) | SQL | Hard | 2026-11-03 |
 | [In Plain View](./practice/sql/in-plain-view) | SQL | Easy | 2026-11-02 |
 | [Gone in Seconds](./practice/sql/gone-in-seconds) | SQL | Medium | 2026-11-02 |
