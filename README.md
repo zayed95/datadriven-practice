@@ -15,7 +15,7 @@ Scored work from [DataDriven](https://datadriven.io/u/zayed95), committed here a
 | [Look But Don't Touch](./practice/sql/look-but-don-t-touch) | SQL | Easy | 2026-11-25 |
 | [Above the Fold](./practice/sql/above-the-fold) | SQL | Medium | 2026-11-24 |
 | [Where You Stand](./practice/sql/where-you-stand) | SQL | Hard | 2026-11-24 |
-| [Mentorship User Pairs](./practice/sql/mentorship-user-pairs) | SQL | Medium | 2026-11-23 |
+| [Unlikely Mentors](./practice/sql/unlikely-mentors) | SQL | Medium | 2026-11-23 |
 | [The Cache That Ate the Cluster](./practice/sql/the-cache-that-ate-the-cluster) | SQL | Medium | 2026-11-23 |
 | [Love at First Ad](./practice/sql/love-at-first-ad) | SQL | Medium | 2026-11-23 |
 | [Deep Pockets](./practice/sql/deep-pockets) | SQL | Easy | 2026-11-23 |
