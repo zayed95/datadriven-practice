@@ -31,7 +31,7 @@ Scored work from [DataDriven](https://datadriven.io/u/zayed95), committed here a
 | [Past the Threshold](./practice/sql/past-the-threshold) | SQL | Easy | 2026-11-09 |
 | [The Original Keeper](./practice/python/the-original-keeper) | Python | Easy | 2026-11-08 |
 | [Where the Lines Break](./practice/python/where-the-lines-break) | Python | Easy | 2026-11-08 |
-| [Average Review Comments by Author](./practice/sql/average-review-comments-by-author) | SQL | Medium | 2026-11-08 |
+| [Everyone's a Critic](./practice/sql/everyone-s-a-critic) | SQL | Medium | 2026-11-08 |
 | [Creative Differences](./practice/sql/creative-differences) | SQL | Hard | 2026-11-07 |
 | [Signed In Elsewhere](./practice/sql/signed-in-elsewhere) | SQL | Medium | 2026-11-05 |
 | [Still Standing](./practice/sql/still-standing) | SQL | Hard | 2026-11-04 |
