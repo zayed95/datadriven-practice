@@ -23,7 +23,7 @@ Scored work from [DataDriven](https://datadriven.io/u/zayed95), committed here a
 | [Across the Aisles](./practice/sql/across-the-aisles) | SQL | Hard | 2026-11-22 |
 | [Put It on Their Tab](./practice/sql/put-it-on-their-tab) | SQL | Hard | 2026-11-17 |
 | [The Perennials](./practice/sql/the-perennials) | SQL | Medium | 2026-11-17 |
-| [Average Results for Python Searches](./practice/sql/average-results-for-python-searches) | SQL | Medium | 2026-11-16 |
+| [The Bottomless Shelf](./practice/sql/the-bottomless-shelf) | SQL | Medium | 2026-11-16 |
 | [Lost Between Pages](./practice/sql/lost-between-pages) | SQL | Medium | 2026-11-13 |
 | [The Loudest in the Room](./practice/sql/the-loudest-in-the-room) | SQL | Easy | 2026-11-11 |
 | [Screen Presence](./practice/sql/screen-presence) | SQL | Medium | 2026-11-10 |
