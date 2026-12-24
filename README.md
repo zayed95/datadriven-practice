@@ -21,7 +21,7 @@ Scored work from [DataDriven](https://datadriven.io/u/zayed95), committed here a
 | [Deep Pockets](./practice/sql/deep-pockets) | SQL | Easy | 2026-11-23 |
 | [The Hunger Shift](./practice/data_modeling/the-hunger-shift) | Data Modeling | Easy | 2026-11-22 |
 | [Across the Aisles](./practice/sql/across-the-aisles) | SQL | Hard | 2026-11-22 |
-| [Allocations in Top Spending Region](./practice/sql/allocations-in-top-spending-region) | SQL | Hard | 2026-11-17 |
+| [Put It on Their Tab](./practice/sql/put-it-on-their-tab) | SQL | Hard | 2026-11-17 |
 | [The Perennials](./practice/sql/the-perennials) | SQL | Medium | 2026-11-17 |
 | [Average Results for Python Searches](./practice/sql/average-results-for-python-searches) | SQL | Medium | 2026-11-16 |
 | [High Engagement Pages](./practice/sql/high-engagement-pages) | SQL | Medium | 2026-11-13 |
